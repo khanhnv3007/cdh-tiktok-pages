@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – Creator Data Hub - Tiktok</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; color: #333; line-height: 1.7; }
+    h1 { color: #111; border-bottom: 2px solid #eee; padding-bottom: 12px; }
+    h2 { color: #222; margin-top: 32px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { border: 1px solid #ddd; padding: 10px 14px; text-align: left; }
+    th { background: #f5f5f5; font-weight: 600; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 13px; font-weight: 600; }
+    .local { background: #e8f5e9; color: #2e7d32; }
+    .server { background: #fff3e0; color: #e65100; }
+    .never { background: #fce4ec; color: #c62828; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #eee; color: #888; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy – Creator Data Hub - Tiktok</h1>
+<p><strong>Last updated:</strong> March 10, 2026</p>
+<p>
+  Creator Data Hub - Tiktok ("the Extension") is a Chrome extension that helps TikTok creators
+  export, analyze, and back up their own creator studio data (videos, comments, analytics)
+  to Google Drive. This policy explains what data is collected and how it is used.
+</p>
+
+<h2>1. Data We Collect</h2>
+
+<table>
+  <thead>
+    <tr><th>Data</th><th>Where stored</th><th>Purpose</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TikTok videos, comments, subtitles, analytics</td>
+      <td><span class="badge local">Local only</span></td>
+      <td>Core feature — scan and display your creator data</td>
+    </tr>
+    <tr>
+      <td>Account settings &amp; preferences</td>
+      <td><span class="badge local">Local only</span></td>
+      <td>Saved in chrome.storage.local, never transmitted</td>
+    </tr>
+    <tr>
+      <td>Google Drive OAuth token</td>
+      <td><span class="badge local">Local only</span></td>
+      <td>Managed by Chrome Identity API; not stored by us</td>
+    </tr>
+    <tr>
+      <td>Email address</td>
+      <td><span class="badge server">Our server</span></td>
+      <td>License verification (Supabase)</td>
+    </tr>
+    <tr>
+      <td>Anonymous device ID</td>
+      <td><span class="badge server">Our server</span></td>
+      <td>Associate events with a device for license checks</td>
+    </tr>
+    <tr>
+      <td>Usage events (e.g. scan_start, backup_complete)</td>
+      <td><span class="badge server">Our server</span></td>
+      <td>Anonymous analytics to improve the extension</td>
+    </tr>
+    <tr>
+      <td>Extension version, session ID, timestamp</td>
+      <td><span class="badge server">Our server</span></td>
+      <td>Bundled with each usage event for debugging</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. Data We Never Collect</h2>
+<ul>
+  <li>TikTok login credentials or passwords</li>
+  <li>Personal TikTok content (DMs, private messages)</li>
+  <li>Browsing history outside of <code>tiktok.com</code></li>
+  <li>Financial information of any kind</li>
+</ul>
+
+<h2>3. Third-Party Services</h2>
+<ul>
+  <li><strong>Google Drive API</strong> – used to upload backup files to <em>your own</em> Google Drive account. We do not access any Drive files beyond what the Extension creates.</li>
+  <li><strong>Supabase</strong> – our backend for license verification and anonymous usage analytics. Data is stored in the EU (Ireland) region. See <a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>.</li>
+  <li><strong>TikTok</strong> – the Extension reads data from TikTok Studio pages you are already logged into. It does not send your TikTok data to any third party.</li>
+</ul>
+
+<h2>4. Data Retention</h2>
+<ul>
+  <li><strong>Local data</strong>: stored until you uninstall the Extension or clear Extension storage.</li>
+  <li><strong>Server data (Supabase)</strong>: usage events are retained for 90 days and then deleted automatically. Email and device ID are retained as long as your license is active.</li>
+</ul>
+
+<h2>5. Your Rights</h2>
+<p>
+  You may request deletion of your account data (email, device ID, usage events) by contacting us.
+  Local data can be deleted at any time from Chrome → Extensions → Creator Data Hub → "Clear data".
+</p>
+
+<h2>6. Security</h2>
+<p>
+  All communication with our servers uses HTTPS/TLS. Google OAuth tokens are managed exclusively
+  by the Chrome Identity API and are never transmitted to our servers.
+</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>We may update this policy. Changes will be reflected in the "Last updated" date above.</p>
+
+<h2>8. Contact</h2>
+<p>Questions? Email us at: <a href="mailto:support@creatordatahub.com">support@creatordatahub.com</a></p>
+
+<footer>
+  Creator Data Hub - Tiktok &copy; 2026. All rights reserved.
+</footer>
+
+</body>
+</html>
